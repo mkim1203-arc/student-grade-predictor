@@ -1,0 +1,32 @@
+{
+  "model_name": "RandomForest",
+  "best_params": {
+    "model__max_depth": "None",
+    "model__min_samples_leaf": "5",
+    "model__n_estimators": "300"
+  },
+  "cv_r2": 0.8755,
+  "test_r2": 0.8564,
+  "test_rmse": 1.7161,
+  "test_mae": 1.0684,
+  "n_train": 316,
+  "n_test": 79,
+  "all_cv_r2_baseline": {
+    "LinearRegression": 0.8271,
+    "Ridge": 0.8273,
+    "Lasso": 0.7716,
+    "DecisionTree": 0.761,
+    "SVR": 0.6937,
+    "RandomForest": 0.851,
+    "GradientBoosting": 0.8489
+  },
+  "all_cv_r2_tuned": {
+    "LinearRegression": 0.8271,
+    "Ridge": 0.8273,
+    "Lasso": 0.8315,
+    "DecisionTree": 0.8344,
+    "SVR": 0.8311,
+    "RandomForest": 0.8755,
+    "GradientBoosting": 0.8683
+  }
+}
